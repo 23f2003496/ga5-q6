@@ -7,7 +7,7 @@ app.use(express.json());
 // Your registered normalized email
 const EMAIL = "23f2003496@ds.study.iitm.ac.in".trim().toLowerCase();
 
-app.post('/*', (req, res) => {
+app.post('/mcp', (req, res) => {
     const body = req.body;
     
     // Validate JSON-RPC format
